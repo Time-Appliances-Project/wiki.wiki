@@ -2,6 +2,7 @@
 
 | Index | Date | Topics | Speakers | Slides |
 | --- | --- | --- | --- | --- |
+| #169 | Oct-07, 2026 | Neo Clouds & AI Sovereignty: Deterministic Timing as the Foundation of Trusted Distributed Intelligence | Ankur Sharma, Ramki Ramakrishnan |
 | #168 | Sep-23, 2026 | [TSN for Aerospace](https://www.youtube.com/watch?v=Be101XDiGvo) | Jorge Garrido, Ph.D. | [Slides](https://drive.google.com/file/d/14_h-uRwI_voKq1fstshYnM3TdO0ygxEx/view?usp=drive_link) |
 | #167 | Sep-09, 2026 | [Simplified Approach for Grandmaster](https://www.youtube.com/watch?v=HgfcXiYoo4g) | Octo Halsema | [Slides](https://drive.google.com/file/d/1g6EkQ7o1mZC1c0dNYRUiqSAcRx2rvATb/view?usp=drive_link) |
 | #166 | Aug-26, 2026 | [TimeHAT Applicatin with PTP4L and PHC2SYS](https://www.youtube.com/watch?v=jcvOs5cIX68) | Tom Brady | [Slides](https://drive.google.com/file/d/1OjbxOmK1YrxFm1w_a-ZDuMtuGrgPCf0G/view?usp=drive_link) |
