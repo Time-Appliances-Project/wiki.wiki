@@ -120,15 +120,21 @@ Dial in
 
 <a name="upcoming-calls"></a>
 
-### Upcoming Calls <sup>[edit](https://github.com/Time-Appliances-Project/wiki/wiki/Home/_edit "Opens the whole-page editor; find Upcoming Calls")</sup>
+### Upcoming Calls <sup>[edit](https://github.com/Time-Appliances-Project/wiki/wiki/Upcoming-Calls/_edit "Edit only Upcoming Calls")</sup>
+
+<!-- BEGIN SECTION: upcoming-calls -->
 
 |  | Date | Topics | Speakers |
 | --- | --- | --- | --- |
 | #169 | Oct-07, 2026 | Neo Clouds & AI Sovereignty: Deterministic Timing as the Foundation of Trusted Distributed Intelligence | Ankur Sharma, Ramki Ramakrishnan |
 
+<!-- END SECTION: upcoming-calls -->
+
 <a name="recordings-from-past-calls"></a>
 
-### Recordings from Past Calls <sup>[edit](https://github.com/Time-Appliances-Project/wiki/wiki/Home/_edit "Opens the whole-page editor; find Recordings from Past Calls")</sup>
+### Recordings from Past Calls <sup>[edit](https://github.com/Time-Appliances-Project/wiki/wiki/Recordings-from-Past-Calls/_edit "Edit only Recordings from Past Calls")</sup>
+
+<!-- BEGIN SECTION: recordings-from-past-calls -->
 
 | Index | Date | Topics | Speakers | Slides |
 | --- | --- | --- | --- | --- |
@@ -300,6 +306,8 @@ Dial in
 | #03 | Aug-12, 2020 | [TAP Vision as well as the impact of precision oscillator noise on PTP time error](https://www.youtube.com/watch?v=dpOQm2UwuEw) | Dotan Levi | Slides |
 | #02 | Jul-29, 2020 | [Detailed Project Proposal and Discussion](https://www.youtube.com/watch?v=t_Pskf9CtC4) | Michel Ouellette | Slides |
 | #01 | Jul-15, 2020 | [Proposal to launch OCP-TAP Incubation Project](https://www.youtube.com/watch?v=Fznz0T_rC2M) | Ahmad Byagowi, Ph.D. | [Slides](https://drive.google.com/file/d/1WAUl4JVaakqCY8e7yZlQiz5j6NhMkHPb/view?usp=sharing) |
+
+<!-- END SECTION: recordings-from-past-calls -->
 
 ## Call Calendar
 
