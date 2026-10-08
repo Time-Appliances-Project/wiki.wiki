@@ -2,7 +2,7 @@
 
 |  | Date | Topics | Speakers |
 | --- | --- | --- | --- |
-| #174 | Dec-16, 2026 | Frequency and Time Synchronization in Low-Cost Embedded Systems | Tamas Kovacshazy |
+| #174 | Dec-16, 2026 | Frequency and Time Synchronization in Low-Cost Embedded Systems | Tamas Kovacshazy, Ph.D. |
 | #173 | Dec-02, 2026 | SD RI PLL for Underserved Communities | Chrstina Carreon |
 | #172 | Nov-18, 2026 | Super-scale PTP network deployment | Wen Xu |
 | #171 | Nov-04, 2026 | Comparison of TWSTFT to PTP for long-haul | Amir Osman |
