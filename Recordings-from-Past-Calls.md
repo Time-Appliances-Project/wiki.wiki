@@ -2,7 +2,7 @@
 
 | Index | Date | Topics | Speakers | Slides |
 | --- | --- | --- | --- | --- |
-| #171 | Nov-04, 2026 | Comparison of TWSTFT to PTP for long-haul | Amir Osman |
+| #171 | Nov-04, 2026 | Comparison of TWSTFT to PTP for long-haul | Amir Osman | Slides |
 | #170 | Oct-21, 2026 | [Timing in critical infrastructures: from science to traceability and certification, from accuracy to resilience](https://www.youtube.com/watch?v=OgQKi7IM8zU) | Davide Calonico, Ph.D. | [Slides](https://drive.google.com/file/d/1RH89cmdp8srhvP1D0YFl9NOZ4kAoWhQI/view?usp=drive_link) |
 | #169 | Oct-07, 2026 | Neo Clouds & AI Sovereignty: Deterministic Timing as the Foundation of Trusted Distributed Intelligence | Ankur Sharma, Ramki Ramakrishnan | [Slides](https://drive.google.com/file/d/1ECpG5O23Z-IHC4kB7luid7OS62pMmv-H/view?usp=drive_link) |
 | #168 | Sep-23, 2026 | [TSN for Aerospace](https://www.youtube.com/watch?v=Be101XDiGvo) | Jorge Garrido, Ph.D. | [Slides](https://drive.google.com/file/d/14_h-uRwI_voKq1fstshYnM3TdO0ygxEx/view?usp=drive_link) |
