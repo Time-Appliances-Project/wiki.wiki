@@ -2,7 +2,7 @@
 
 | Index | Date | Topics | Speakers | Slides |
 | --- | --- | --- | --- | --- |
-| #172 | Nov-18, 2026 | Space Time Card V2 | Philip Linden | [Slides](https://drive.google.com/file/d/1rvwAmE2QDmB9vF8ddTuGAg0G9n86g-ZU/view?usp=drive_link) |
+| #172 | Nov-18, 2026 | [Space Time Card V2](https://www.youtube.com/watch?v=cs-1m2fxr_M) | Philip Linden | [Slides](https://drive.google.com/file/d/1rvwAmE2QDmB9vF8ddTuGAg0G9n86g-ZU/view?usp=drive_link) |
 | #171 | Nov-04, 2026 | [Comparison of TWSTFT to PTP for long-haul](https://www.youtube.com/watch?v=HA_RZf9DdCg) | Amir Osman | [Slides](https://drive.google.com/file/d/1iHmKCtHlVjtjOCEw-zxWCQbl4QFfhl9k/view?usp=drive_link) |
 | #170 | Oct-21, 2026 | [Timing in critical infrastructures: from science to traceability and certification, from accuracy to resilience](https://www.youtube.com/watch?v=OgQKi7IM8zU) | Davide Calonico, Ph.D. | [Slides](https://drive.google.com/file/d/1RH89cmdp8srhvP1D0YFl9NOZ4kAoWhQI/view?usp=drive_link) |
 | #169 | Oct-07, 2026 | Neo Clouds & AI Sovereignty: Deterministic Timing as the Foundation of Trusted Distributed Intelligence | Ankur Sharma, Ramki Ramakrishnan | [Slides](https://drive.google.com/file/d/1ECpG5O23Z-IHC4kB7luid7OS62pMmv-H/view?usp=drive_link) |
