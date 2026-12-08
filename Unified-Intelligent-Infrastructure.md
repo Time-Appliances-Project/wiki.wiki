@@ -31,24 +31,58 @@ This workstream serves as a platform to bring together community members, resear
 
 | Author(s) | Link | Project-Type | Notes |
 | --- | --- | --- | --- |
-| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) | [Agentic AI Operating System (AOS)] | Open-Source Project | Coming up soon… |
-| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) | [Semantic Intent Protocol (SIP) – Deterministic Control Plane for AI Systems](https://github.com/ansharma0923/semantic-intent-protocol) | Open-Source Project | Semantic Intent Protocol (SIP) is an open, deterministic control-plane protocol for AI agents, services, and infrastructure systems. |
-| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) | [Capability Discovery Protocol (CDP) – A protocol for intent-driven discovery of agents, services, and products](https://github.com/ansharma0923/capability-discovery-protocol) | Open-Source Project | Capability Discovery Protocol (CDP) is an Intent-driven discovery layer for capabilities, skills, APIs, services, workflows, and agents. |
+| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) | [Agent Operating System (AOS Core)](https://aoscore.org/) | Open-Source Project | Active. Architecture-agnostic framework for agentic systems covering intent, capability discovery, identity, authority, policy, trust, governance, execution assurance, auditability, and observability. [Documentation and Release Notes](https://aoscore.org/release-notes/). |
+| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) | [Semantic Intent Protocol (SIP) – Deterministic Control Plane for AI Systems](https://github.com/ansharma0923/semantic-intent-protocol) | Open-Source Project | SIP is an open, deterministic control-plane protocol for AI agents, services, and infrastructure systems. |
+| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) | [Capability Discovery Protocol (CDP) – A Protocol for Intent-Driven Discovery](https://github.com/ansharma0923/capability-discovery-protocol) | Open-Source Project | Intent-driven discovery layer for capabilities, skills, APIs, services, workflows, and agents. |
+| UII Community | [Time Synchronization in Distributed AI Infrastructure](https://drive.google.com/drive/folders/19JoTcqDVdDBtNdZeJN9N7R_9kjMIyjhQ?usp=sharing) | Research and Experimental Validation | Active. Investigates the impact of clock synchronization, clock skew, and timing uncertainty on distributed AI training, inference, observability, event ordering, and fault attribution. |
+| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/), [Hesham Elbakoury](https://www.linkedin.com/in/helbakoury/) | TempoTrace | Research and Specification Development | Active research on timestamp provenance, clock quality, synchronization health, timing uncertainty, and application-specific confidence policies for distributed systems. |
+| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) and UII Contributors | EventVerity / Open Causality Confidence (OpenCC) | Research and Specification Development | Develops a multi-evidence approach to causal confidence using sequence identifiers, event lineage, message dependencies, acknowledgments, retries, network evidence, synchronization health, and timestamps. Experimental validation is ongoing. |
+| [Hesham Elbakoury](https://www.linkedin.com/in/helbakoury/), [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/), Reynaldo Gil and UII Contributors | Unified AI Infrastructure Observability | Collaborative Research | Explores cross-layer observability across AI workloads, operating systems, networks, accelerators, power, cooling, and physical infrastructure using OpenTelemetry, eBPF, and independent instrumentation. |
+| [Hesham Elbakoury](https://www.linkedin.com/in/helbakoury/), [Deep Shah](https://www.linkedin.com/in/shde/), [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) | Smart Model and LLM Routing | Collaborative Research | Investigates intelligent model selection and routing based on workload requirements, performance, accuracy, resource utilization, and cost. |
+| [Hesham Elbakoury](https://www.linkedin.com/in/helbakoury/) and UII Contributors | Autonomic Network Operations | Collaborative Research | Explores autonomous network monitoring, fault diagnosis, self-configuration, self-healing, and governed remediation. |
+| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/), Reynaldo Gil and UII Contributors | [Distributed Infrastructure Testbeds and Experimental Validation](https://docs.google.com/document/d/1z2nlxlse4_GiYNAD9OaTIbmjeKoo8HaB/edit) | Experimental Infrastructure Initiative | Proposed shared heterogeneous testbeds for reproducible experiments across distributed AI, networking, precision timing, observability, power, cooling, and infrastructure control. |
 
 ## Artifacts
 
 | Author(s) | Link | Artifact-Type | Notes |
 | --- | --- | --- | --- |
-| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) [Deep Shah](https://www.linkedin.com/in/shde/) | [AOS-0000 – Agent Operating Systems (AOS): Integrating Agentic Control Planes into, and Beyond, Traditional Operating Systems](https://arxiv.org/abs/2606.01508) | Whitepaper | This paper introduces the concept of an Agent Operating System (AOS), a systems architecture that integrates an agentic control plane into existing operating systems or, in some models, subsumes selected OS responsibilities over time. |
-| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) [Deep Shah](https://www.linkedin.com/in/shde/) [Hesham Elbakoury](https://www.linkedin.com/in/helbakoury/) [David Lariviere](https://www.linkedin.com/in/davidlariviere/) | [Agent Operating Systems (AOS): Time, Causality, and Observability Failures in Distributed AI Inference Systems](https://arxiv.org/abs/2604.21361) | Whitepaper | This work demonstrates that even small clock skew between nodes can cause observability to become causally incorrect while the system itself remains functionally correct and performant. |
-| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) | [Agent Operating Systems (AOS): Integrating Agentic Control Planes into, and Beyond, Traditional Operating Systems](https://www.authorea.com/users/1023853/articles/1387373-agent-operating-systems-aos-integrating-agentic-control-planes-into-and-beyond-traditional-operating-systems) | Whitepaper | This paper introduces the concept of an Agent Operating System (AOS), a systems architecture that integrates an agentic control plane into existing operating systems or, in some models, subsumes selected OS responsibilities over time. |
-| [Ion Stoica](https://www.linkedin.com/in/ionstoica) | [Ray: Unified Compute Engine for AI](https://drive.google.com/file/d/1F30bjPXKGMuRfGOqmzgWUe0FJWBZ47zf/view?usp=sharing) | Whitepaper | Ray is a unified compute engine that scales AI workloads effortlessly across CPUs and GPUs with simple Python APIs. |
+| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/), [Deep Shah](https://www.linkedin.com/in/shde/) | [AOS-0000 – Agent Operating Systems (AOS): Integrating Agentic Control Planes into, and Beyond, Traditional Operating Systems](https://arxiv.org/abs/2606.01508) | Whitepaper | Introduces the concept of an Agent Operating System (AOS), a systems architecture that integrates an agentic control plane into existing operating systems or, in some models, subsumes selected OS responsibilities over time. |
+| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) | [AOS Core – Technical Publications and Specifications](https://aoscore.org/publications/) | Whitepapers and Technical Specifications | AOS reference operating architecture, architectural layer definitions, control-plane responsibilities, and capability integration contracts. |
+| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) | [AOS Core – Release Notes](https://aoscore.org/release-notes/) | Open-Source Software Releases | Software release history, implementation progress, evidence validation, governance, and execution assurance capabilities. |
+| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/), [Deep Shah](https://www.linkedin.com/in/shde/), [Hesham Elbakoury](https://www.linkedin.com/in/helbakoury/), [David Lariviere](https://www.linkedin.com/in/davidlariviere/) | [Time, Causality, and Observability Failures in Distributed AI Inference Systems](https://arxiv.org/abs/2604.21361) | Whitepaper | Demonstrates how clock skew between distributed nodes can cause observability to become causally incorrect while application execution remains functionally correct and performant. |
+| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) | [Agent Operating Systems (AOS): Integrating Agentic Control Planes into, and Beyond, Traditional Operating Systems](https://www.authorea.com/users/1023853/articles/1387373-agent-operating-systems-aos-integrating-agentic-control-planes-into-and-beyond-traditional-operating-systems) | Whitepaper | Earlier publication of the AOS architectural concept. |
+| [Hesham Elbakoury](https://www.linkedin.com/in/helbakoury/) | [Prove the Time, Don't Just Shrink the Offset](https://heshamelbakoury.substack.com/p/prove-the-time-dont-just-shrink-the) | Technical Article and Simulation Study | Investigates inter-VM clock quality, uncertainty certification, confidence bounds, and the distinction between measured clock offset and trustworthy timing evidence. |
+| [Hesham Elbakoury](https://www.linkedin.com/in/helbakoury/) | [The AI Data Center Runs on Time](https://heshamelbakoury.substack.com/p/the-ai-data-center-runs-on-time) | Technical Article Series | Three-part series exploring clock quality, clock distribution, high-speed interconnect timing, and synchronization across AI data center infrastructure. |
+| [Hesham Elbakoury](https://www.linkedin.com/in/helbakoury/) | [Where the Femtoseconds Go](https://heshamelbakoury.substack.com/p/where-the-femtoseconds-go) | Technical Article and Simulation Study | Examines reference-clock jitter, high-speed Ethernet and PCIe timing budgets, and their potential implications for accelerator communication reliability. |
+| [Brennen Miller and Elan Eisner – Lightyear Space](https://www.lightyear-space.com/) | [LightTime – GNSS-Independent Timing Network](https://docsend.com/view/r52686dwaijbi3x6) | Community Technical Presentation | Regional TimeHubs, two-way satellite time transfer, timing traceability, signed attestations, data center integration, and initial bench-test results. Presented on December 4, 2026. |
+| [Ankur Sharma](https://www.linkedin.com/in/ankur-sharma-69992914/) and UII Contributors | [UII Experimental Lab Requirements](https://docs.google.com/document/d/1z2nlxlse4_GiYNAD9OaTIbmjeKoo8HaB/edit) | Working Document | Proposed infrastructure requirements for heterogeneous experimental testbeds, precision timing, high-speed networking, accelerator workloads, and independent measurement. |
+| [Ion Stoica](https://www.linkedin.com/in/ionstoica) | [Ray: Unified Compute Engine for AI](https://drive.google.com/file/d/1F30bjPXKGMuRfGOqmzgWUe0FJWBZ47zf/view?usp=sharing) | Whitepaper | Ray is a unified compute engine that scales AI workloads across CPUs and GPUs using Python APIs. |
+
+## Current Research Priorities
+
+The Unified Intelligent Infrastructure (UII) workstream is currently focused on the following research and engineering areas:
+
+- Time synchronization, timing resilience, and temporal correctness in distributed AI infrastructure.
+- Agent Operating Systems, capability discovery, intent-driven orchestration, governance, and execution assurance.
+- Unified observability across applications, operating systems, networks, accelerators, and physical infrastructure.
+- Timestamp provenance, measurement uncertainty, event ordering, and causal confidence.
+- Distributed software-defined instrumentation and real-time edge telemetry processing.
+- Intelligent infrastructure monitoring, autonomous operations, and governed control.
+- Intelligent model routing and infrastructure-aware workload orchestration.
+- Heterogeneous experimental testbeds and reproducible validation methodologies.
+- Emerging computing paradigms, including quantum, neuromorphic, and event-driven systems.
+
+The workstream aims to identify gaps in existing technologies and standards, develop open and vendor-neutral specifications, and validate proposed architectures through reproducible experiments.
 
 ## Sessions | Events | Recordings
 
 | Date-Time | Topic | Speakers/Guests/Participants | Link | Notes |
 | --- | --- | --- | --- | --- |
-| 10/23/2026 – 10:00 – 11:00 AM Pacific Time | OCP-TAP-UII Biweekly Meeting | Open to All, Hosted by: Ankur | [Zoom Link](https://opencompute-org.zoom.us/j/89078875523?pwd=nLkrKTa66fO52DqmODiVjol5sqa4Vn.1) | Agenda: – Progress updates across UII projects, technical discussions, new initiatives, and action items. |
+| 12/18/2026 – 10:00 – 11:00 AM Pacific Time | OCP-TAP-UII Biweekly Meeting – Unified Observability and eBPF Timing Telemetry | Reynaldo Gil, Hesham Elbakoury, Ankur Sharma and UII Community | [Zoom Link](https://opencompute-org.zoom.us/j/89078875523?pwd=nLkrKTa66fO52DqmODiVjol5sqa4Vn.1) | Upcoming session. Open technical discussion on unified observability, eBPF instrumentation, cross-clock-domain timing telemetry, and related AOS, TempoTrace, and EventVerity research. |
+| 12/04/2026 – 10:00 – 11:00 AM Pacific Time | OCP-TAP-UII Biweekly Meeting – Lightyear Space: GNSS-Independent Timing Network | Brennen Miller, Elan Eisner, Ankur Sharma and UII Community | [Meeting Recording](https://opencompute-org.zoom.us/rec/share/HhX63pKky2xgy3LB16BCNSYygIxCEoTdhEOeZ8Y3qcxCi_smXAe52LTo2xm7Rv_T.pn39S527hGJdYvU8) · [Presentation Slides](https://docsend.com/view/r52686dwaijbi3x6) | Lightyear Space presented LightTime, regional TimeHubs, two-way satellite time transfer, timing traceability, and initial bench-test results. Additional updates included AOS Core rc16, VM clock reliability, and AI data center timing research. |
+| 11/20/2026 – 10:00 – 11:00 AM Pacific Time | OCP-TAP-UII Biweekly Meeting – Research and Infrastructure Roundtable | Open to All, Hosted by: Ankur | [Meeting Recording](https://opencompute-org.zoom.us/rec/share/jYi8Ih6SHzjRAhMMPBiAv6DT4xhS8OJnSaaicjcWkeRUt7DoANetUKXPCJ58Zsts.lhrs1WHzN0LZ2ERW) · [Meeting Artifacts](https://drive.google.com/drive/folders/1BpThlOpTI0ZoTJmF73Xc_omKlYDG0DXN?usp=sharing) | Discussed distributed laboratory infrastructure, GNSS-independent time-transfer developments, AOS specification updates, and AI-assisted time synchronization research. |
+| 11/06/2026 – 10:00 – 11:00 AM Pacific Time | OCP-TAP-UII Biweekly Meeting – Agentic Infrastructure and Observability | Curtis Mager, Ankur Sharma and UII Community | [Meeting Artifacts](https://drive.google.com/drive/folders/1BpThlOpTI0ZoTJmF73Xc_omKlYDG0DXN?usp=sharing) | Agentic orchestration demonstration, governance and execution controls, potential AOS interoperability, causal observability, and experimental infrastructure requirements. |
+| 10/23/2026 – 10:00 – 11:00 AM Pacific Time | OCP-TAP-UII Biweekly Meeting – Research and Experimental Infrastructure | Open to All, Hosted by: Ankur | [Meeting Artifacts](https://drive.google.com/drive/folders/1BpThlOpTI0ZoTJmF73Xc_omKlYDG0DXN?usp=sharing) | Discussed distributed laboratory concepts, smart model routing, autonomic network operations, AOS, and timing-aware observability research. |
 | 10/09/2026 – 10:00 – 11:00 AM Pacific Time | OCP-TAP-UII Biweekly Meeting | Open to All, Hosted by: Ankur | [Zoom Link](https://opencompute-org.zoom.us/j/89078875523?pwd=nLkrKTa66fO52DqmODiVjol5sqa4Vn.1) | Agenda: – Progress updates across UII projects, technical discussions, new initiatives, and action items. |
 | 09/25/2026 – 10:00 – 11:00 AM Pacific Time | OCP-TAP-UII Biweekly Meeting | Open to All, Hosted by: Ankur | [Zoom Link](https://opencompute-org.zoom.us/j/89078875523?pwd=nLkrKTa66fO52DqmODiVjol5sqa4Vn.1) | Agenda: – Progress updates across UII projects, technical discussions, new initiatives, and action items. |
 | 09/11/2026 – 10:00 – 11:00 AM Pacific Time | OCP-TAP-UII Biweekly Meeting | Open to All, Hosted by: Ankur | [Meeting Recording](https://opencompute-org.zoom.us/rec/share/sqO_FuyZMaUNdhVYDGf9e5zY5-xLqs24WbSPDXJna4u_7qWpRqGH5kvW8TfnoKWX.HuRjcZ8-xWHij_gV) | [View Projects-Artifacts and Meeting Summaries](https://drive.google.com/drive/folders/1BpThlOpTI0ZoTJmF73Xc_omKlYDG0DXN?usp=sharing) |
@@ -83,3 +117,26 @@ This workstream serves as a platform to bring together community members, resear
 ## Meeting Recordings on YouTube
 
 - [Unified Intelligent Infrastructure calls](https://www.youtube.com/playlist?list=PLWKt3bIoha44) (YouTube playlist)
+
+## Community and Resources
+
+UII is an open collaborative workstream welcoming researchers, engineers, infrastructure operators, technology vendors, and academic institutions.
+
+### Regular Meetings
+
+- Frequency: Biweekly, every other Friday
+- Time: 10:00 – 11:00 AM Pacific Time
+- [Join UII Community Meetings](https://opencompute-org.zoom.us/j/89078875523?pwd=nLkrKTa66fO52DqmODiVjol5sqa4Vn.1)
+
+### Community Links
+
+- [Official OCP UII Workstream Page](https://www.opencompute.org/projects/time-appliances-project-tap/unified-intelligent-infrastructure/)
+- [UII Community Mailing List and Discussions](https://ocp-all.groups.io/g/ocp-tap-uii)
+- [OCP Community Shared Drive](https://drive.google.com/drive/folders/0AFuXorhKP49lUk9PVA)
+- [UII Project Artifacts and Meeting Summaries](https://drive.google.com/drive/folders/1BpThlOpTI0ZoTJmF73Xc_omKlYDG0DXN?usp=sharing)
+- [AOS Project Artifacts](https://drive.google.com/drive/folders/1rQiz7ZeoOd01c50amz3UOR4xrt-UbMow?usp=sharing)
+- [Time Synchronization in AI – Project Artifacts](https://drive.google.com/drive/folders/19JoTcqDVdDBtNdZeJN9N7R_9kjMIyjhQ?usp=sharing)
+- [AOS Core – Open-Source Project](https://aoscore.org/)
+- [UII Meeting Recordings on YouTube](https://www.youtube.com/playlist?list=PLWKt3bIoha44)
+
+Community members are encouraged to propose research topics, contribute technical artifacts, participate in experiments, and collaborate on open specifications and reference architectures.
